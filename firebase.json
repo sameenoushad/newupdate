@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "expencetrackerapp-90181",
+          "appId": "1:724752237291:android:93ec88741600164d2f74ae",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "expencetrackerapp-90181",
+          "configurations": {
+            "android": "1:724752237291:android:93ec88741600164d2f74ae",
+            "ios": "1:724752237291:ios:1e07f738ebf527212f74ae",
+            "macos": "1:724752237291:ios:1e07f738ebf527212f74ae",
+            "web": "1:724752237291:web:18de439dadb9b3e42f74ae",
+            "windows": "1:724752237291:web:4d5bed10f7db0abd2f74ae"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
